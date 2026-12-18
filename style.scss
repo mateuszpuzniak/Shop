@@ -6,6 +6,7 @@
 @use './scss/featuredSection';
 @use './scss/footer';
 @use './scss/login';
+@use './scss/register';
 
 :root {
 	--color-background: #f5f1ea;
@@ -14,9 +15,9 @@
 	--color-secondary: #e7ded2;
 	--color-white: #ffffff;
 	--color-muted: #756b60;
-
 	--color-border: #d8cfc3;
 	--color-hover: #896344;
+	--color-text: #000000;
 }
 * {
 	box-sizing: border-box;

@@ -1,0 +1,84 @@
+.hero-img-login {
+	height: calc(100vh);
+}
+.register-form-container {
+	width: 450px;
+	max-width: 480px;
+	height: auto;
+	min-height: 350px;
+	padding: 30px 20px;
+	margin: 20px 0;
+	box-sizing: border-box;
+}
+
+.register-form {
+	width: 100%;
+	gap: 10px;
+}
+
+.register-form .form-email,
+.register-form .form-pass {
+	width: 240px;
+}
+
+.register-form .form-email label,
+.register-form .form-pass label {
+	width: 100%;
+	padding-bottom: 3px;
+}
+
+.register-form .form-email input,
+.register-form .form-pass input {
+	width: 100%;
+}
+
+.password-requirements {
+	width: 240px;
+	font-size: 13px;
+	color: var(--color-text);
+}
+
+.password-requirements p {
+	font-size: 15px !important;
+	text-align: left !important;
+	margin-bottom: 5px;
+}
+
+.password-requirements ul {
+	padding-left: 20px;
+	margin: 5px 0;
+}
+
+.password-requirements li {
+	margin-bottom: 3px;
+}
+
+.register-terms {
+	width: 240px;
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	font-size: 13px;
+	color: var(--color-text);
+}
+
+.register-terms input {
+	cursor: pointer;
+}
+.terms-checkbox {
+    accent-color: #a47752;
+}
+// RESPONSYWNOŚĆ
+
+@media (max-width: 500px) {
+	.login-form-container,
+	.register-form-container {
+		width: 95%;
+		max-width: 450px;
+	}
+
+	.hero-img-login .container {
+		padding: 0 10px;
+		box-sizing: border-box;
+	}
+}

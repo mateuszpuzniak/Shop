@@ -60,17 +60,24 @@
         <div class="container">
             <div class="login-form-container">
                 <h1>Logowanie</h1>
-                <p>Witaj ponownie! Zaloguj się, aby kontynuować.</p>
+                <p>Witaj ponownie!
+                    <br>
+                    Zaloguj się, aby kontynuować.
+                </p>
                 <form action="#" method="post" class="login-form">
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
+                    <div class="form-email">
+                        <label for="email">Email:</label>
+                        <input placeholder="Wpisz e-mail" type="email" id="email" name="email" required>
+                    </div>
 
-                    <label for="password">Hasło:</label>
-                    <input type="password" id="password" name="password" required>
+                    <div class="form-pass">
+                        <label for="password">Hasło:</label>
+                        <input placeholder="Wpisz hasło" type="password" id="password" name="password" required>
+                    </div>
 
-                    <button type="submit">Zaloguj się</button>
+                    <button type="submit" class="login-btn">Zaloguj się</button>
                 </form>
-                
+                <a class="login-register" href="register.html">Zarejestruj się.</a>
             </div>
         </div>
 
@@ -127,7 +134,7 @@
                     </div>
                     <div class="footerContactInfo">
                         <div class="footerContact">
-                            <div><i class="fa-regular fa-envelope"></i></div> 
+                            <div><i class="fa-regular fa-envelope"></i></div>
                             <p>kontakt@boothick.pl</p>
                         </div>
                         <div class="footerContact">
@@ -138,7 +145,8 @@
                             <div><i class="fa-solid fa-location-dot"></i></div>
                             <p>ul. Przykładowa 1,
                                 <br>
-                                00-000 Rzeszów</p>
+                                00-000 Rzeszów
+                            </p>
                         </div>
                     </div>
                 </div>
