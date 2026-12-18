@@ -1180,6 +1180,43 @@ a {
     width: 100%;
   }
 }
+.login-form-container {
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: var(--color-white);
+  padding: 60px 40px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(164, 119, 82, 0.6) 0%, rgba(255, 255, 255, 0.2) 100%);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease-in-out both;
+}
+
+.hero-img-login {
+  height: calc(100vh - 100px - 83px);
+  width: 100%;
+  background-image: url(../img/heroImg.png);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-img-login .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 0 60px;
+  position: relative;
+  z-index: 1;
+}
+
 :root {
   --color-background: #f5f1ea;
   --color-primary: #292722;
